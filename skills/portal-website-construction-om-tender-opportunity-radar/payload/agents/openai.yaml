@@ -1,0 +1,19 @@
+display_name: "门户网站建设运维招投标商机雷达"
+display_name_en: "Portal Website Construction and Operations Tender Radar"
+short_description: "发现门户网站建设与运维招投标线索并核验栏目内容、网站群、迁移接口与运维保障边界"
+description: "查询门户网站建设、政府网站与政务门户改版升级、网站群与内容管理平台、信息发布与政务公开系统及门户网站运维保障的采购、中标与采购意向公告；默认全国近30个自然日第1页，按需核验建设性质、功能范围、栏目与内容管理口径、部署许可、历史数据迁移、接口集成、无障碍与适老化、信创与等保要求及金额口径，分析默认近6个月有限样本。区分新建开发、改版升级、迁移整合、订阅许可、内容运营与运维保障；通用IT运维、机房网络与云资源运维、纯域名主机、纯OA组织门户及未明确含门户网站建设或运维模块的数字政府大包不自动纳入。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $portal-website-construction-om-tender-opportunity-radar 查找门户网站建设运维招投标商机，并依据公告核验栏目与内容管理、网站群、无障碍适老化、数据迁移、接口集成及运维保障边界。"
+examples_zh:
+  - "查全国近30天门户网站建设采购公告，先看第1页。"
+  - "核验这份政府门户网站招标是否包含栏目与内容管理、信息发布、网站群、无障碍适老化、数据迁移、接口集成和运维保障。"
+  - "分析近6个月门户网站建设运维招投标公告的地区分布，区分新建开发、改版升级和运维保障，说明样本范围与限制。"
+examples_en:
+  - "Find portal website construction procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this government portal tender covers columns and content management, information publishing, website groups, accessibility, data migration, system interfaces and operations support."
+  - "Analyze the regional distribution of portal website construction and operations tenders over the last six months, separating new builds, redesigns and maintenance, and state the sample limits."
+interface:
+  display_name: "门户网站建设运维招投标商机雷达"
+  short_description: "发现门户网站建设与运维招投标线索并核验栏目内容、网站群、迁移接口与运维保障边界"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $portal-website-construction-om-tender-opportunity-radar 查找并核验门户网站建设运维招投标商机。"
